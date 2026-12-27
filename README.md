@@ -16,7 +16,7 @@
 
 - [jana-locate](https://github.com/lukivan8/jana-locate): turns free-text addresses in Kazakhstan into structured ones, and works offline (Go)
 - [ex_unit_atlas](https://github.com/lukivan8/ex_unit_atlas): turns ordinary ExUnit tests into a readable report of what an app guarantees (Elixir, [on Hex](https://hex.pm/packages/ex_unit_atlas))
-- [folio](https://github.com/lukivan8/folio): a local document workspace with interactive CSV analysis and contextual AI (TypeScript)
+- [datacenter-metrics](https://github.com/lukivan8/datacenter-metrics): live telemetry for datacenter devices, from the ingestion API to the dashboard, built as a take-home task (TypeScript)
 - [Bir Söz](https://www.birsoz.kz/): a simple browser extension for learning Kazakh, built at a hackathon it won (TypeScript)
 
 ### Recognition
